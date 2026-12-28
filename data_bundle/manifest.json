@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "source_url": "https://archive.ics.uci.edu/static/public/519/heart+failure+clinical+records.zip",
+  "dataset_doi": "10.24432/C5Z89R",
+  "license": "CC BY 4.0",
+  "paper_doi": "10.1186/s12911-020-1023-5",
+  "raw_sha256": "9c73cea7468ff5d517801ec050fe9993da5912fce4b56f296f8df3b38dd75912",
+  "python": "3.12.2",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "requests": "2.34.2"
+  },
+  "rows": {
+    "all": 299,
+    "train": 239,
+    "test": 60
+  },
+  "target": "DEATH_EVENT",
+  "feature_sets": {
+    "clinical11": [
+      "age",
+      "creatinine_phosphokinase",
+      "ejection_fraction",
+      "platelets",
+      "serum_creatinine",
+      "serum_sodium",
+      "anaemia",
+      "diabetes",
+      "high_blood_pressure",
+      "sex",
+      "smoking"
+    ],
+    "top2": [
+      "serum_creatinine",
+      "ejection_fraction"
+    ]
+  },
+  "transformed_column_order": {
+    "clinical11": [
+      "age",
+      "creatinine_phosphokinase",
+      "ejection_fraction",
+      "platelets",
+      "serum_creatinine",
+      "serum_sodium",
+      "anaemia",
+      "diabetes",
+      "high_blood_pressure",
+      "sex",
+      "smoking"
+    ],
+    "top2": [
+      "serum_creatinine",
+      "ejection_fraction"
+    ]
+  },
+  "excluded_classification_columns": [
+    "time",
+    "record_id"
+  ],
+  "notes": [
+    "EDA uses training data only",
+    "No holdout metrics computed",
+    "No clipping or resampling",
+    "CV must refit preprocessing in each fold"
+  ]
+}
